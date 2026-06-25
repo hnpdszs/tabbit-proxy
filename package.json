@@ -1,0 +1,12 @@
+{
+  "name": "tabbit-proxy",
+  "version": "1.0.0",
+  "description": "Tabbit API proxy for regions with restricted access",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
